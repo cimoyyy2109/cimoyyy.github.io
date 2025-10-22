@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Sekolah Dasar Kreatif</title>
+</head>
+<body>
+    <header>
+        <h1>SD Kreatif Bangsa</h1>
+        <p>Menciptakan Generasi Emas Penuh Inovasi</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#profil">Profil Sekolah</a></li>
+            <li><a href="#galeri">Galeri Kegiatan</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="beranda">
+            <h2>Selamat Datang!</h2>
+            <p>Di sinilah anak-anak bersemangat untuk belajar dan bermain. Sekolah kami fokus pada pengembangan karakter dan potensi akademik.</p>
+            <img src="gambar_anak_sekolah.jpg" alt="Foto anak-anak di sekolah" width="500">
+        </section>
+
+        <section id="profil">
+            <h2>Profil Sekolah</h2>
+            <h3>Visi</h3>
+            <p>Menjadi sekolah unggulan yang melahirkan siswa berakhlak mulia, cerdas, dan mandiri.</p>
+            <h3>Fasilitas</h3>
+            <ul>
+                <li>Ruang Kelas Nyaman dan Interaktif</li>
+                <li>Perpustakaan Lengkap</li>
+                <li>Lapangan Olahraga Serbaguna</li>
+                <li>Laboratorium Komputer</li>
+            </ul>
+        </section>
+
+        <section id="galeri">
+            <h2>Galeri Kegiatan</h2>
+            <p>Lihat keseruan kegiatan belajar mengajar dan ekstrakurikuler kami:</p>
+            <img src="gambar_upacara.jpg" alt="Kegiatan Upacara Bendera" width="300">
+            <img src="gambar_ekskul.jpg" alt="Kegiatan Ekstrakurikuler Seni" width="300">
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 SD Kreatif Bangsa. | Alamat: Jl. Pendidikan No. 123 | Telp: (021) 123456</p>
+        <p>Dibuat dengan ❤️</p>
+    </footer>
+</body>
+</html>
